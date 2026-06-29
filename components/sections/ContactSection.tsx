@@ -61,9 +61,9 @@ subtitle="Have a project in mind? Drop us a message and we&apos;ll get back to y
                 Say hello 👋
               </h3>
               <p className="text-gray-500 text-sm leading-relaxed">
-                We love collaborating with ambitious teams. Tell us about your
-                project and let's create something great together.
-              </p>
+  We love collaborating with ambitious teams. Tell us about your
+  project and let&apos;s create something great together.
+</p>
             </div>
 
             {contactInfo.map(({ icon: Icon, label, value }) => (
