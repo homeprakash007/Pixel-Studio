@@ -44,9 +44,8 @@ export default function ContactSection() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle
           badge="Get in touch"
-          title="Let's work together"
-          subtitle="Have a project in mind? Drop us a message and we'll get back to you within 24 hours."
-        />
+          title="Let&apos;s work together"
+subtitle="Have a project in mind? Drop us a message and we&apos;ll get back to you within 24 hours."        />
 
         <div className="mt-16 grid grid-cols-1 lg:grid-cols-5 gap-12">
           {/* Left: Contact info */}
@@ -106,8 +105,7 @@ export default function ContactSection() {
                   Message sent!
                 </p>
                 <p className="text-gray-400 mt-2 text-sm">
-                  Thanks for reaching out. We'll get back to you within 24 hours.
-                </p>
+Thanks for reaching out. We&apos;ll get back to you within 24 hours.                </p>
               </motion.div>
             ) : (
               <form
